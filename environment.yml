@@ -1,0 +1,9 @@
+name: big-data-practices
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - notebook
+  - numpy
+  - pandas
+  - seaborn
+  - matplotlib
