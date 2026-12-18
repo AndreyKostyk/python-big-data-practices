@@ -31,8 +31,8 @@ conda activate big-data-practices
 
 ## Данные
 
-- `data/titanic.csv` — датасет Titanic, используемый в практиках по CSV и модуле 6.
-- `data/test.csv` — дополнительный CSV-файл, приложенный к материалам курса.
+- `data/titanic.csv.bz2` — сжатый исходный датасет Titanic. Pandas автоматически распознаёт формат BZIP2 по расширению.
+- `data/test.csv.gz` — дополнительный CSV-файл курса в сжатом формате GZIP.
 
 ## Состав выполненных заданий
 
