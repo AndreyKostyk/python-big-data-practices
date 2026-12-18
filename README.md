@@ -29,6 +29,25 @@ conda activate big-data-practices
 
 Ноутбуки содержат кодовые ячейки и сохранённые результаты выполнения. Персональные значения в учебных примерах заменены демонстрационными и могут быть изменены перед запуском.
 
+## Работа с ветками локально
+
+Чтобы получить проект на компьютер вместе со всеми ветками:
+
+```bash
+git clone https://github.com/AndreyKostyk/python-big-data-practices.git
+cd python-big-data-practices
+git branch -a
+```
+
+Чтобы открыть нужную практику, переключитесь на её ветку и запустите JupyterLab из папки проекта:
+
+```bash
+git switch module-1
+jupyter lab
+```
+
+Для остальных модулей замените `module-1` на `module-2`, `module-3`, `module-4`, `module-5` или `module-6`. После внесения своих изменений отправляйте коммиты в выбранную ветку командой `git push origin module-N`.
+
 ## Данные
 
 - `data/titanic.csv.bz2` — сжатый исходный датасет Titanic. Pandas автоматически распознаёт формат BZIP2 по расширению.
